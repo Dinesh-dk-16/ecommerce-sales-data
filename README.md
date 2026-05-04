@@ -1,4 +1,4 @@
-# 📊 E-commerce Sales Data Analysis
+# 📊 Mini E-commerce Sales Data Analysis
 
 ## 🧑‍💼 Project Overview
 This project demonstrates an end-to-end data analysis workflow using Python (Pandas) and MySQL. The objective was to clean and transform raw e-commerce sales data and generate meaningful business insights.
