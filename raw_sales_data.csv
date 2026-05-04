@@ -1,0 +1,10 @@
+order_id,customer_name,product,category,price,quantity,order_date,city,payment_method
+1001,John Doe,Laptop,Electronics,55000,1.0,2023-01-05,Hyderabad,Credit Card
+1002,Jane Smith,Mobile,Electronics,20000,2.0,2023/01/06,Bangalore,UPI
+1003,,Headphones,Electronics,1500,1.0,05-01-2023,Chennai,Cash
+1004,Robert Brown,T-shirt,Clothing,700,3.0,2023-01-08,,Debit Card
+1005,Emily Davis,Shoes,Clothing,abc,2.0,2023-01-09,Mumbai,Credit Card
+1006,Michael Wilson,Watch,Accessories,2500,,2023-01-10,Delhi,UPI
+1007,Sarah Taylor,Bag,Accessories,1800,1.0,2023-13-01,Kolkata,Cash
+1008,David Lee,Laptop,Electronics,55000,1.0,2023-01-12,Hyderabad,Credit Card
+1008,David Lee,Laptop,Electronics,55000,1.0,2023-01-12,Hyderabad,Credit Card
